@@ -1,0 +1,25 @@
+# Compilação do Rust (Cargo)
+/target/
+**/*.rs.bk
+*.pdb
+
+# Arquivos de ambiente e segredos (Importante para senhas do MariaDB)
+.env
+.env.*
+!.env.example
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Se você gerar arquivos de dump de banco localmente para testes
+*.sql.gz
+dump.sql
+
+.agents
+
+# Added by cargo
+
+/target
