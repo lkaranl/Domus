@@ -18,20 +18,20 @@ Baseado na arquitetura proposta, este documento serve como um checklist geral pa
 ## 🎯 Fase 2: Banco de Dados e Modelos Base
 *O foco aqui é desenhar o esquema e as structs (models) para cada módulo.*
 
-- [ ] Instalar o CLI do `sqlx` (`cargo install sqlx-cli`).
-- [ ] Módulo `inventory` (Lista de Compras Domiciliar):
-  - [ ] Criar migração da tabela `inventory_items` (id, nome, quantidade, categoria, comprado).
-  - [ ] Criar as Structs mapeadas do banco de dados em `src/modules/inventory/models.rs`.
-- [ ] Módulo `calendar` (Lembretes / Eventos da Casa):
-  - [ ] Criar migração da tabela `events` (id, titulo, descricao, data_inicio, data_fim, local).
-  - [ ] Criar as Structs em `src/modules/calendar/models.rs`.
-- [ ] Módulo `devices` (Gestão de Dispositivos / Sensores):
-  - [ ] Criar migração da tabela `devices` (id, nome, tipo, endereco_ip, status_atual).
-  - [ ] Criar as Structs em `src/modules/devices/models.rs`.
-- [ ] Módulo `monitoring` (Status da Rede Local):
-  - [ ] Criar migração da tabela `monitoring_logs` (id, metrica, valor, data_registro).
-  - [ ] Criar as Structs em `src/modules/monitoring/models.rs`.
-- [ ] Executar migrações do banco.
+- [x] Instalar o CLI do `sqlx` (`cargo install sqlx-cli`).
+- [x] Módulo `inventory` (Lista de Compras Domiciliar):
+  - [x] Criar migração da tabela `inventory_items` (id, nome, quantidade, categoria, comprado).
+  - [x] Criar as Structs mapeadas do banco de dados em `src/modules/inventory/models.rs`.
+- [x] Módulo `calendar` (Lembretes / Eventos da Casa):
+  - [x] Criar migração da tabela `events` (id, titulo, descricao, data_inicio, data_fim, local).
+  - [x] Criar as Structs em `src/modules/calendar/models.rs`.
+- [x] Módulo `devices` (Gestão de Dispositivos / Sensores):
+  - [x] Criar migração da tabela `devices` (id, nome, tipo, endereco_ip, status_atual).
+  - [x] Criar as Structs em `src/modules/devices/models.rs`.
+- [x] Módulo `monitoring` (Status da Rede Local):
+  - [x] Criar migração da tabela `monitoring_logs` (id, metrica, valor, data_registro).
+  - [x] Criar as Structs em `src/modules/monitoring/models.rs`.
+- [x] Executar migrações do banco.
 
 ---
 
